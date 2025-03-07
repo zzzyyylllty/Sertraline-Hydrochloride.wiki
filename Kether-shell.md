@@ -1,8 +1,10 @@
-The Kether script was created by Mr. izzel.
+The [Kether Script](kether.tabooproject.org) was created by Mr. izzel.
 
 It can be used to execute instructions, modify data, game modes, parse Placeholder API, etc.
 
 Let's start learning!
+
+[Kether Script List](kether.tabooproject.org/list.html)
 
 # Basic
 
@@ -20,4 +22,6 @@ For example, we want to run tell "ThisIsATest" shell...
 
 `/depazitems kether eval tell "ThisIsATest"`
 
-So, what can the statement **tell "ThisIsATest"** do? You may have already guessed.
+So, what can the statement `tell "ThisIsATest"` do? You may have already guessed.
+
+
