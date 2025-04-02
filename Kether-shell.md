@@ -26,4 +26,4 @@ for all my plugin you can use `/chotenapi eval <script>`.
 > 
 > if any [ check 1 == 1 check 2 == 1 ] then tell "1 == 1 OR 2 == 1"
 > 
-> if aall [ check 1 == 1 check 2 == 2 ] then tell "1 == 1 AND 2 == 2"
+> if all [ check 1 == 1 check 2 == 2 ] then tell "1 == 1 AND 2 == 2"
