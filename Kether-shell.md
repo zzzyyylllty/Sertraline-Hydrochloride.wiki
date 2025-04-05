@@ -14,6 +14,11 @@ for all my plugin you can use `/chotenapi eval <script>`.
 
 [https://github.com/zzzyyylllty/ChoTenChat/wiki/Kether](https://github.com/zzzyyylllty/ChoTenChat/wiki/Kether)
 
+# DepazItems/Sertraline's Shells
+
+* `depaz consume` (Item amount -1/consume 1 item)
+* `depaz printitem` (Required debug mode)
+
 # Examples
 
 > command papi "say Hello,%player_name%" as op
