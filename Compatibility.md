@@ -1,0 +1,12 @@
+Support generate item from:
+
+* TabooLib ParseToItemStack - `TL`, `TABOOLIB` (Untested)
+* MMOItems - `MI`
+* NeigeItems - `NI` (Untested)
+* Zaphkiel - `ZA`, `ZP` (Untested)
+* MythicMobs - `MM`, `MYTHIC` (Untested)
+* MagicCosmetics - `MC`, `MAGIC` (Untested)
+* SX-Item - `SX`, `SX-ITEM`, `SXITEM` (Untested)
+* ItemsAdder - `IA` (Untested)
+* Oxaren - `OX` (Untested)
+* CraftEngine - `CE` (Untested)
