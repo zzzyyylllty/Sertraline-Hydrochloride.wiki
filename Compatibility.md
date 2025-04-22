@@ -12,4 +12,3 @@ Support generate item from:
 * ItemsAdder - `IA` (Untested)
 * Oxaren - `OX` (Untested)
 * CraftEngine - `CE` (Untested)
-* AzureFlow - `AF` (Untested)
