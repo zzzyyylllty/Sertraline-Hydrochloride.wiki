@@ -12,3 +12,8 @@ Support generate item from:
 * ItemsAdder - `IA` (Untested)
 * Oxaren - `OX` (Untested)
 * CraftEngine - `CE` (Untested)
+
+Usage:
+> `MI:CONSUMABLE.DEPAZ_ITEMS`
+> `ZP:MAGIC_SMOKE`
+> ...
