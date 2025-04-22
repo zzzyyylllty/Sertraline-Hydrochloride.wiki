@@ -1,3 +1,5 @@
+**Required 0.3.6+**
+
 Support generate item from:
 
 * TabooLib ParseToItemStack - `TL`, `TABOOLIB` (Untested)
@@ -10,3 +12,4 @@ Support generate item from:
 * ItemsAdder - `IA` (Untested)
 * Oxaren - `OX` (Untested)
 * CraftEngine - `CE` (Untested)
+* AzureFlow - `AF` (Untested)
