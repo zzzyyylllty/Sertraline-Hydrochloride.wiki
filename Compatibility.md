@@ -14,6 +14,8 @@ Support generate item from:
 * CraftEngine - `CE` (Untested)
 
 Usage:
-> `MI:CONSUMABLE.DEPAZ_ITEMS`
+> `MI:CONSUMABLE.MAGIC_PAPER`
+>
 > `ZP:MAGIC_SMOKE`
+>
 > ...
