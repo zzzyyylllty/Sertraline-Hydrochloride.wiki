@@ -32,3 +32,10 @@ for all my plugin you can use `/chotenapi eval <script>`.
 > if any [ check 1 == 1 check 2 == 1 ] then tell "1 == 1 OR 2 == 1"
 > 
 > if all [ check 1 == 1 check 2 == 2 ] then tell "1 == 1 AND 2 == 2"
+
+## Inline Kether
+
+You may use `<kether:xxx>` in item anywhere.
+
+![QQ_1745414616475](https://github.com/user-attachments/assets/8b79cb6a-8a8f-44fa-b823-5bb3b7b49cec)
+
