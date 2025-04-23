@@ -11,11 +11,13 @@ Support generate item from:
 * SX-Item - `SX`, `SX-ITEM`, `SXITEM` (Untested)
 * ItemsAdder - `IA` (Untested)
 * Oxaren - `OX` (Untested)
-* CraftEngine - `CE` (Untested)
+* CraftEngine - `CE`
 
 Usage:
 > `MI:CONSUMABLE.MAGIC_PAPER`
 >
-> `ZP:MAGIC_SMOKE`
+> `ZP:MAGIC_PAPER`
+>
+> `CE:kangelitem.magic_paper`
 >
 > ...
