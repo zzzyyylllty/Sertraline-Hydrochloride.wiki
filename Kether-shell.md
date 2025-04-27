@@ -10,7 +10,7 @@ You can use `/depazapi eval <script>` to eval Kether, ex: `/depazapi eval tell "
 
 for all my plugin you can use `/chotenapi eval <script>`.
 
-# Wiki Moved
+# Another Wiki
 
 [https://github.com/zzzyyylllty/ChoTenChat/wiki/Kether](https://github.com/zzzyyylllty/ChoTenChat/wiki/Kether)
 
@@ -19,23 +19,22 @@ for all my plugin you can use `/chotenapi eval <script>`.
 * `depaz consume` (Item amount -1/consume 1 item)
 * `depaz printitem` (Required debug mode)
 
-# Examples
-
-> command papi "say Hello,%player_name%" as op
->
-> command papi "money give %player_name% 1000" as console
->
-> tell color papi "&6Hello,%player_name%"
->
-> if check papi "%player_health%" >= 20 then tell "You are healthy" else tell "you are unhealthy"
-> 
-> if any [ check 1 == 1 check 2 == 1 ] then tell "1 == 1 OR 2 == 1"
-> 
-> if all [ check 1 == 1 check 2 == 2 ] then tell "1 == 1 AND 2 == 2"
-
-## Inline Kether
+## Item Kether
 
 You may use `<kether:xxx>` in item anywhere.
 
 ![QQ_1745414616475](https://github.com/user-attachments/assets/8b79cb6a-8a8f-44fa-b823-5bb3b7b49cec)
 
+# Basic
+
+## Tell
+
+Tell a message to sender, isn't it simple?
+
+> tell {action} | send {action} | message {action}
+
+Let's try and see:
+
+> /sertraline api eval tell "Hello World!"
+
+![QQ_1745743456200](https://github.com/user-attachments/assets/f24a67d9-94d4-4b2c-aaa5-6e60e422c5fe)
