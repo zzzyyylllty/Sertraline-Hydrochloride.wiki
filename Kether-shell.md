@@ -51,8 +51,22 @@ Let's try it:
 
 ![QQ_1745743618479](https://github.com/user-attachments/assets/379b52b1-1bf1-4d91-93cc-f8ef21d75af3)
 
-LLet's put it together...
+## Link Together
+
+Let's put it together...
 
 > /sertraline api eval tell papi "%player_name% Love ChoTenChan"
 
 ![QQ_1745743690748](https://github.com/user-attachments/assets/42f0efc5-b1a9-4d74-9631-cced1a215502)
+
+## Command
+
+run a command.
+
+> command {action} [as (console|player|op)]
+
+Let us try it:
+
+> /sertraline api eval command papi "say %player_name%,Hello!" as console
+
+![QQ_1745743890601](https://github.com/user-attachments/assets/7a70c8d6-0d47-4ca0-950b-43d6b05139b1)
