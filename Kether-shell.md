@@ -70,3 +70,21 @@ Let us try it:
 > /sertraline api eval command papi "say %player_name%,Hello!" as console
 
 ![QQ_1745743890601](https://github.com/user-attachments/assets/7a70c8d6-0d47-4ca0-950b-43d6b05139b1)
+
+## Sender
+
+return kether executer.
+
+> /sertraline api eval sender
+
+![QQ_1745744040619](https://github.com/user-attachments/assets/9a375b17-9cf2-4f61-baca-8d9c99c8fbff)
+
+## Inline
+
+run a kether in string.
+
+> inline {action} | function {action}
+
+> /sertraline api eval tell inline "my name is {{ sender }}"
+
+![QQ_1745744115502](https://github.com/user-attachments/assets/b2714717-e9aa-4a69-b334-cd37f555837a)
