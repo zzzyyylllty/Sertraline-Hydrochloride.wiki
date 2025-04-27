@@ -38,3 +38,21 @@ Let's try and see:
 > /sertraline api eval tell "Hello World!"
 
 ![QQ_1745743456200](https://github.com/user-attachments/assets/f24a67d9-94d4-4b2c-aaa5-6e60e422c5fe)
+
+## Papi
+
+Solve papi from a string
+
+> papi {action} | placeholder {action}
+
+Let's try it:
+
+> /sertraline api eval papi "Name: %player_name%"
+
+![QQ_1745743618479](https://github.com/user-attachments/assets/379b52b1-1bf1-4d91-93cc-f8ef21d75af3)
+
+LLet's put it together...
+
+> /sertraline api eval tell papi "%player_name% Love ChoTenChan"
+
+![QQ_1745743690748](https://github.com/user-attachments/assets/42f0efc5-b1a9-4d74-9631-cced1a215502)
