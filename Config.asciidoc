@@ -1,0 +1,35 @@
+# Config
+```
+debug: true
+lang: en_US
+item:
+  no-replacement-consume: true
+attribute:
+  debounce-time: 500
+  default-definer: sertraline_<slot>
+  require-enabled-slot:
+    - HELMET
+    - CHESTPLATE
+    - LEGGINGS
+    - BOOTS
+    - ANY_HAND
+action:
+  throttle-time: 500
+  require-enabled-slot:
+    - HELMET
+    - CHESTPLATE
+    - LEGGINGS
+    - BOOTS
+    - ANY_HAND
+
+# 1.1.3 Start
+skill:
+  throttle-time: 200
+  require-enabled-slot:
+    - HELMET
+    - CHESTPLATE
+    - LEGGINGS
+    - BOOTS
+    - ANY_HAND
+  default-engine: MYTHIC
+```
