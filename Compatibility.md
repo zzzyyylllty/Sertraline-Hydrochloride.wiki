@@ -30,3 +30,14 @@ TEST_CRAFT_ENGINE_ITEM:
     material: CE:kangelitem.stamp_collector
     material-lore: true
 ```
+
+## Chemdah Item Selector
+![QQ_1746501111556](https://github.com/user-attachments/assets/dc56b4b3-cc0b-410e-98c9-05e7e6cbd5ba)
+
+Usage:
+
+```
+depaz:apple
+needy:apple
+sertraline:apple
+```
