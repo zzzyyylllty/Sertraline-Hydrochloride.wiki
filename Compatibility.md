@@ -41,3 +41,5 @@ depaz:apple
 needy:apple
 sertraline:apple
 ```
+
+Chemdah ItemID Lowercase Is Required.
