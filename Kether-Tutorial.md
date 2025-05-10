@@ -4,23 +4,11 @@ It can be used to execute instructions, modify data, game modes, parse Placehold
 
 Let's start learning!
 
-[Kether Script List](kether.tabooproject.org/list.html)
-
-[Another Kether Script List](https://8aka-team.github.io/TabooLib-guide/kether-list)
-
+[Kether Script List](https://8aka-team.github.io/TabooLib-guide/kether-list)
 
 You can use `/depazapi eval <script>` to eval Kether, ex: `/depazapi eval tell "Hello World"`
 
 for all my plugin you can use `/chotenapi eval <script>`.
-
-# Another Wiki
-
-[https://github.com/zzzyyylllty/ChoTenChat/wiki/Kether](https://github.com/zzzyyylllty/ChoTenChat/wiki/Kether)
-
-# DepazItems/Sertraline's Shells
-
-* `depaz consume` (Item amount -1/consume 1 item)
-* `depaz printitem` (Required debug mode)
 
 ## Item Kether
 
