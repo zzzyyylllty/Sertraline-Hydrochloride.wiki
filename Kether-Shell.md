@@ -18,7 +18,7 @@
 
 * `MiniTell` (Required debug mode)
 
-> minitell {minimessage}
+> minitell {action}
 
 > Tell a player mini-message message.
 
@@ -26,7 +26,7 @@
 
 * `SertralineMythicMobs Cast` (Required debug mode)
 
-> smm cast {skill} trigger {trigger} power {power}
+> smm cast {action} trigger {action} power {action}
 
 > Cast a skill.
 > 
