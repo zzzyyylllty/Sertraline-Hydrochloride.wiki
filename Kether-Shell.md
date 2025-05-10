@@ -40,3 +40,8 @@
 
 ----
 
+* `SertralineMythicMobs Cast` (Required debug mode)
+
+> effect (g|give|r|rem|remove|c|clear) [{action} {action} {action}]
+
+> Grant player an effect.
