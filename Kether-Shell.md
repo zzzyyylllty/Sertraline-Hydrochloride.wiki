@@ -40,7 +40,7 @@
 
 ----
 
-* `SertralineMythicMobs Cast` (Required debug mode)
+* `Sertraline Effect` (Required debug mode)
 
 > effect (g|give|r|rem|remove|c|clear) [{action} {action} {action}]
 
