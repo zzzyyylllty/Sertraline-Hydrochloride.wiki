@@ -16,7 +16,7 @@
 
 ----
 
-* `MiniTell` (Required debug mode)
+* `MiniTell`
 
 > minitell {action}
 
@@ -24,7 +24,7 @@
 
 ----
 
-* `SertralineMythicMobs Cast` (Required debug mode)
+* `SertralineMythicMobs Cast`
 
 > smm cast {action} trigger {action} power {action}
 
@@ -40,7 +40,7 @@
 
 ----
 
-* `Sertraline Effect` (Required debug mode)
+* `Sertraline Effect`
 
 > effect (g|give|r|rem|remove|c|clear) [{action} {action} {action}]
 
