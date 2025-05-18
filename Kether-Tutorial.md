@@ -14,7 +14,7 @@ for all my plugin you can use `/chotenapi eval <script>`.
 
 You may use `<kether:xxx>` in item anywhere.
 
-1.1.4+ please use `{{ }}` .
+1.5.0+ please use `<k> {shell} <ke>` .
 
 ![QQ_1745414616475](https://github.com/user-attachments/assets/8b79cb6a-8a8f-44fa-b823-5bb3b7b49cec)
 
