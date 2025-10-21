@@ -1,5 +1,5 @@
 # 欢迎
-从 [Modrinth](https://modrinth.com/plugin/sertralineitem) 或者从 [Github Release](https://github.com/zzzyyylllty/Sertraline-Hydrochloride/releases) 获取 Sertraline。**请注意这些免费的构建文件会落后 至少 1 个版本**。
+从 [Modrinth](https://modrinth.com/plugin/sertralineitem) 或者从 [Github Release](https://github.com/zzzyyylllty/Sertraline-Hydrochloride/releases) 获取 Sertraline。**请注意我们只免费提供稳定版的文件**。
 
 Sertraline 是开源的，显而易见。您可以自行 fork 并按照您的喜好修改代码。
 
