@@ -61,4 +61,27 @@ test:customdata: # 必须是你在features里面写的ID
   - test:customData
 ```
 
+对于需要在物品生成时进行的处理器，我们提供了一个示例，将物品的名称替换为刚才注册的customdata：
+
+```kotlin
+fun testAdapter(item: ItemStack,sItem: ModernSItem,player: Player?): ItemStack {
+    val i = item
+    val c = AdapterUtil(sItem.data) // 读取物品的数据，其内数据为 {test:customdata="123" ...} 。
+    val prefix = "test"
+    val meta = i.itemMeta
+    val name = c.getTextComponent("$prefix:name", sItem, player)
+    if (name != null) meta.displayName(name)
+    i.itemMeta = meta
+    return i
+}
+```
+
+最后，你需要通过itemManager注册处理器：
+```kotlin
+// 请修改你的 Processor ID
+itemManager.registerProcessor("test") { sItem, item, player ->
+        testAdapter(item, sItem, player)
+    }
+```
+
 现在你应该能理解处理器的用法了。让我们继续吧。
