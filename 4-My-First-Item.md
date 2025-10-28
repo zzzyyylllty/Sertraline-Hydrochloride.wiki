@@ -2,7 +2,7 @@
 
 ## Creating Files
 
-Create your first item in the `plugins/Sertraline/workspace` directory. Currently, only YML format is supported. Support for other formats like JSON and TOML may be added in the future.
+Create your first item in the `plugins/Sertraline/workspace` directory. Currently, we support YAML, JSON and TOML format.
 
 > [!TIP]
 > Sertraline supports deep directory reading and nested folders.
