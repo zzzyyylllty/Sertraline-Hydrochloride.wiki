@@ -55,8 +55,8 @@ Although the configuration is quite simple, let's briefly analyze it:
 
 Next, run `/sertraline reload` and use `/sertraline item give Embian` to Enjoy!
 
-<img width="1920" height="1050" alt="image" src="https://github.com/user-attachments/assets/51175153-2a45-4820-b96a-d4f45cbb8c0d" />
-<img width="1164" height="212" alt="image" src="https://github.com/user-attachments/assets/819bb686-796a-449b-8f81-bae757d5ba7c" />
+<img alt="image" src="https://github.com/user-attachments/assets/51175153-2a45-4820-b96a-d4f45cbb8c0d" />
+<img alt="image" src="https://github.com/user-attachments/assets/819bb686-796a-449b-8f81-bae757d5ba7c" />
 
 Looking for more configurations, such as custom model paths? Please refer to the subsequent reference section. This concludes the tutorial on creating your first item.
 
